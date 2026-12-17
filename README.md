@@ -23,10 +23,10 @@
 
 ### About Me
 
-- Network Engineering student at Universiti Malaysia Sabah.
+- Network Engineering student.
 - Interested in networking, software development and AI.
 - Currently exploring automation and creative coding.
-- Based in Sabah, Malaysia.
+
 
 ### Technologies
 
